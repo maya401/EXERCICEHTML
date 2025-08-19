@@ -1,0 +1,101 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+    width: 100%;
+    height: 109vh;
+    background:linear-gradient(to top, rgba(0,0,0,0.5)50%);
+    background-image: url(arbre.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+header{
+    width: 100%;
+    height: 70px;
+}
+.navbar{
+    width: 1200px;
+    height: 70px;
+    padding: 10px;
+    display: flex;
+    float: left;
+    justify-content: space-around;
+}
+.logo{
+    color: orangered;
+}
+nav ul{
+    display: flex;
+    justify-content: space-around;
+    list-style-type: none;
+    width: 40%;
+    font-size: 20px;
+}
+ul a{
+    text-decoration: none;
+    color: orangered;
+}
+a:hover{
+    color: white;
+}
+.chercher{
+    font-family: 'Times New Roman';
+    padding: 10px;
+    border: 2px solid orangered;
+    border-radius: 5px;
+    background-color: transparent;
+    border-right: none;
+    margin-top: 10px;
+    font-size: 15px;
+    color: white;
+}
+.btn{
+    border: 2px solid orangered;
+    border-radius: 5px;
+    background-color: orangered;
+    color: white;
+    width: 100px;
+    height: 40px;
+    margin-left: 10px;
+}
+.container{
+    display: flex;
+}
+.box{
+    width: 1000px;
+    height: auto;
+    color: white;
+    position: relative;
+    margin-top: 50px;
+    margin-left: 40px;
+}
+.box h1{
+    color: white;
+    padding-left: 20px;
+    font-family: 'Times New Roman';
+    margin-top: 9%;
+    letter-spacing: 2px;
+}
+.box para{
+    padding-left: 20px;
+    padding-bottom: 25px;
+    letter-spacing: 1.2px;
+    line-height: 30px;
+    font-family: Arial;
+}
+span{
+    color: orangered;
+    font-weight: bold;
+}
+.box1{
+    display: flex;
+    margin-top: 150px;
+    margin-right: 20px;
+    gap: 10px;
+}
+   
+
+
